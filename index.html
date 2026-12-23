@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>NOTHING / Motion Studies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#top">N<span>/</span>TH</a>
+    <div class="top-meta"><span>INDEPENDENT MOTION PLAYGROUND</span><span class="live-dot"></span><span id="clock">00:00:00</span></div>
+    <button class="sound-toggle" id="soundToggle" aria-label="サウンド切り替え"><span class="sound-bars"><i></i><i></i><i></i><i></i></span><span id="soundLabel">SOUND OFF</span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-kicker"><span>VOL. 001 — 2026</span><span>NO PURPOSE. JUST FORM.</span></div>
+      <div class="hero-title-wrap">
+        <h1 class="hero-title" aria-label="NOTHING IN PARTICULAR"><span class="line-one">NOTHING</span><span class="line-two">IN <em>PARTICULAR</em><b>.</b></span></h1>
+        <div class="hero-orbit" aria-hidden="true"><div class="orbit-ring"></div><div class="orbit-core"></div><span class="orbit-label">FIG. 00</span></div>
+      </div>
+      <div class="hero-bottom"><p>何の役にも立たない。<br>だから、ずっと見ていられる。</p><a href="#experiments" class="scroll-link">SCROLL TO WASTE TIME <span>↓</span></a></div>
+      <div class="vertical-note">A COLLECTION OF UNNECESSARY MOVEMENTS — EST. JUST NOW</div>
+    </section>
+
+    <section class="ticker" aria-label="装飾テキスト"><div class="ticker-track"><span>FORM FOLLOWS NOTHING</span><b>✳</b><span>USELESS BY DESIGN</span><b>✳</b><span>FORM FOLLOWS NOTHING</span><b>✳</b><span>USELESS BY DESIGN</span><b>✳</b></div></section>
+
+    <section class="intro" id="experiments">
+      <div class="section-index">[ 01 — THE COLLECTION ]</div>
+      <div class="intro-copy"><p class="eyebrow">A VERY SERIOUS STUDY OF ABSOLUTELY NOTHING</p><h2>動く理由は、<br><i>ありません。</i></h2><p class="intro-desc">意味、目的、効率。そういうものを一旦ぜんぶ置いておく。<br>ここにあるのは、ただ気持ちよく動く形だけ。</p></div>
+      <div class="asterisk">✳</div>
+    </section>
+
+    <section class="experiments">
+      <article class="experiment exp-one">
+        <div class="exp-head"><span>STUDY 001</span><span>01 / 04</span></div>
+        <div class="stage stage-liquid"><div class="liquid-shape"></div><div class="liquid-shape second"></div><div class="liquid-cross">+</div><span class="stage-caption">SOFT MATTER / 12 SEC LOOP</span></div>
+        <div class="exp-foot"><h3>Soft Matter</h3><p>形を保つ気がない。</p><span class="exp-tag">BLEND / MORPH</span></div>
+      </article>
+      <article class="experiment exp-two">
+        <div class="exp-head"><span>STUDY 002</span><span>02 / 04</span></div>
+        <div class="stage stage-type"><div class="type-word">MOVE<span>!</span></div><div class="type-outline">MOVE!</div><div class="type-small">WITHOUT GOING ANYWHERE</div></div>
+        <div class="exp-foot"><h3>Typographic Panic</h3><p>文字が少し落ち着きない。</p><span class="exp-tag">KINETIC TYPE</span></div>
+      </article>
+      <article class="experiment exp-three">
+        <div class="exp-head"><span>STUDY 003</span><span>03 / 04</span></div>
+        <div class="stage stage-grid"><div class="grid-field" id="gridField"></div><div class="grid-center">0</div><span class="stage-caption">A PATTERN WITH NO PATTERN</span></div>
+        <div class="exp-foot"><h3>Almost Organized</h3><p>秩序のような、気のせい。</p><span class="exp-tag">GENERATIVE / 2D</span></div>
+      </article>
+      <article class="experiment exp-four">
+        <div class="exp-head"><span>STUDY 004</span><span>04 / 04</span></div>
+        <div class="stage stage-portal"><div class="portal"><div></div><div></div><div></div><div></div><div></div></div><span class="portal-word">ELSEWHERE</span><span class="stage-caption">A DOOR TO NOWHERE</span></div>
+        <div class="exp-foot"><h3>Elsewhere-ish</h3><p>どこにも繋がっていない入口。</p><span class="exp-tag">DEPTH / LOOP</span></div>
+      </article>
+    </section>
+
+    <section class="interlude"><div class="interlude-no">02</div><p>THIS IS NOT A TOOL.<br>THIS IS NOT A PRODUCT.<br><span>THIS IS A MOMENT.</span></p><div class="interlude-shape"></div></section>
+
+    <section class="playground">
+      <div class="section-index">[ 03 — INTERACTION ]</div><div class="playground-head"><h2>触っても、<br><i>何も起きない。</i></h2><p>……ように見えて、少しだけ変わる。</p></div>
+      <div class="play-area" id="playArea"><div class="play-ring ring-a"></div><div class="play-ring ring-b"></div><div class="play-ring ring-c"></div><div class="play-dot"></div><span class="play-instruction">MOVE YOUR CURSOR / TOUCH</span><span class="play-coord" id="coords">X 000 / Y 000</span></div>
+    </section>
+
+    <section class="end-card"><div class="end-top"><span>END OF SOMETHING</span><span>OR MAYBE NOT</span></div><div class="end-title">THAT'S<br><em>ENOUGH.</em></div><div class="end-bottom"><span>YOU'VE ACCOMPLISHED NOTHING.</span><button id="again">DO IT AGAIN ↗</button></div></section>
+  </main>
+  <footer><a class="wordmark" href="#top">N<span>/</span>TH</a><span>© 2026 — MADE FOR NO REASON</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
